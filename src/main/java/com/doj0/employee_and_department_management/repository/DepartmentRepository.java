@@ -11,9 +11,9 @@ public interface DepartmentRepository
     extends JpaRepository<Department, UUID>,
     JpaSpecificationExecutor<Department> {
 
-    boolean existsByName(String name);
+    boolean existsByNameIgnoreCase(String name);
 
     boolean existsByCode(String code);
 
-    boolean existsByNameNotId(String name); 
+    boolean existsByNameIgnoreCaseNotId(String name, UUID id); 
 }
