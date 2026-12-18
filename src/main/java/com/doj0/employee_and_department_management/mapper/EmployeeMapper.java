@@ -14,7 +14,7 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor
 public class EmployeeMapper {
 
-    private DepartmentMapper departmentMapper;
+    private final DepartmentMapper departmentMapper;
 
     public Employee toEntity(
         RegisterEmployeeRequest dto,
