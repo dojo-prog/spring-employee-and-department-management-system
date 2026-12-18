@@ -51,6 +51,14 @@ public class EmployeeService {
             );
         }
 
+        if (request.getDepartmentId() != null) {
+            spec = spec.and(
+                EmployeeSpecification.belongsToDepartment(
+                    request.getDepartmentId()
+                )
+            );
+        }
+
         if (request.getEmploymentType() != null) {
             spec = spec.and(
                 EmployeeSpecification.belongsToEmploymentType(

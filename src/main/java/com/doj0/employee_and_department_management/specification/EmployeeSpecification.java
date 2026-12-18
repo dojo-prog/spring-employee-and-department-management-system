@@ -1,6 +1,7 @@
 package com.doj0.employee_and_department_management.specification;
 
 import java.time.LocalDate;
+import java.util.UUID;
 
 import org.springframework.data.jpa.domain.Specification;
 
@@ -20,6 +21,11 @@ public class EmployeeSpecification {
                 cb.like(cb.lower(root.get("email")), pattern)
             );
         };
+    }
+
+    public static Specification<Employee> belongsToDepartment(UUID id) {
+        return (root, query, cb) -> 
+            cb.equal(root.get("department").get("id"), id);
     }
 
     public static Specification<Employee> belongsToEmploymentType(EmploymentType type) {

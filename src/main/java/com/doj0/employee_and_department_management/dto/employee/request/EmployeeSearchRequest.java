@@ -1,6 +1,7 @@
 package com.doj0.employee_and_department_management.dto.employee.request;
 
 import java.time.LocalDate;
+import java.util.UUID;
 
 import org.springframework.data.domain.Sort;
 
@@ -16,6 +17,8 @@ import lombok.Setter;
 public class EmployeeSearchRequest {
 
     private String keyword; 
+
+    private UUID departmentId;
 
     private EmploymentType employmentType; 
 
