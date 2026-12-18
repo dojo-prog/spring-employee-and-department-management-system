@@ -151,7 +151,7 @@ public class EmployeeService {
                 new EmployeeNotFoundException()
             );
 
-        if (employeeRepository.existsByEmailIgnoreCaseNotId(
+        if (employeeRepository.existsByEmailIgnoreCaseAndIdNot(
             request.getEmail().trim(), 
             id
         )) {

@@ -13,5 +13,5 @@ public interface EmployeeRepository
 
     boolean existsByEmailIgnoreCase(String email);
 
-    boolean existsByEmailIgnoreCaseNotId(String email, UUID id);
+    boolean existsByEmailIgnoreCaseAndIdNot(String email, UUID id);
 }

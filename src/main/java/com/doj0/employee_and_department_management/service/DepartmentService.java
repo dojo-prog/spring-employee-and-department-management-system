@@ -99,7 +99,7 @@ public class DepartmentService {
                 new DepartmentNotFoundException()
             );
 
-        if (departmentRepository.existsByNameIgnoreCaseNotId(
+        if (departmentRepository.existsByNameIgnoreCaseAndIdNot(
             request.getName().trim(),
             id
         )) {

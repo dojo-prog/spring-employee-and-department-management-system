@@ -15,5 +15,5 @@ public interface DepartmentRepository
 
     boolean existsByCode(String code);
 
-    boolean existsByNameIgnoreCaseNotId(String name, UUID id); 
+    boolean existsByNameIgnoreCaseAndIdNot(String name, UUID id); 
 }
