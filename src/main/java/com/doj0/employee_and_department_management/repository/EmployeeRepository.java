@@ -11,7 +11,7 @@ public interface EmployeeRepository
     extends JpaRepository<Employee, UUID>,
     JpaSpecificationExecutor<Employee> {
 
-    boolean existsByEmail(String email);
+    boolean existsByEmailIgnoreCase(String email);
 
-    boolean existsByEmailNotId(String email, UUID id);
+    boolean existsByEmailIgnoreCaseNotId(String email, UUID id);
 }

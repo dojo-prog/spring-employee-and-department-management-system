@@ -117,8 +117,8 @@ public class EmployeeService {
                 new DepartmentNotFoundException()
             );
 
-        if (employeeRepository.existsByEmail(
-            request.getEmail().trim().toLowerCase()
+        if (employeeRepository.existsByEmailIgnoreCase(
+            request.getEmail().trim()
         )) {
             throw new DuplicateEmployeeException(
                 "An employee with this email already exists"
@@ -151,8 +151,8 @@ public class EmployeeService {
                 new EmployeeNotFoundException()
             );
 
-        if (employeeRepository.existsByEmailNotId(
-            request.getEmail().trim().toLowerCase(), 
+        if (employeeRepository.existsByEmailIgnoreCaseNotId(
+            request.getEmail().trim(), 
             id
         )) {
             throw new DuplicateEmployeeException(
