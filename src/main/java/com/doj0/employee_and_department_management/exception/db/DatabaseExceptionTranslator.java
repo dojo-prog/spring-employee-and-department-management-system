@@ -2,12 +2,14 @@ package com.doj0.employee_and_department_management.exception.db;
 
 import org.postgresql.util.PSQLException;
 import org.springframework.dao.DataIntegrityViolationException;
+import org.springframework.stereotype.Component;
 
 import com.doj0.employee_and_department_management.exception.custom.DuplicateDepartmentException;
 import com.doj0.employee_and_department_management.exception.custom.DuplicateEmployeeException;
 import com.doj0.employee_and_department_management.exception.custom.InvalidEmployeeStatusException;
 import com.doj0.employee_and_department_management.exception.custom.InvalidEmploymentTypeException;
 
+@Component
 public class DatabaseExceptionTranslator {
 
     public RuntimeException translate(
