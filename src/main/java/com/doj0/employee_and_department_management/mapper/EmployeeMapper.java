@@ -24,11 +24,11 @@ public class EmployeeMapper {
 
         employee.setDepartment(department);
 
-        employee.setFirstName(dto.getFirstName());
-        employee.setLastName(dto.getLastName());
-        employee.setEmail(dto.getEmail().toLowerCase());
-        employee.setPhoneNumber(dto.getPhoneNumber());
-        employee.setJobTitle(dto.getJobTitle());
+        employee.setFirstName(dto.getFirstName().trim());
+        employee.setLastName(dto.getLastName().trim());
+        employee.setEmail(dto.getEmail().trim().toLowerCase());
+        employee.setPhoneNumber(dto.getPhoneNumber().trim());
+        employee.setJobTitle(dto.getJobTitle().trim());
         employee.setEmploymentType(dto.getEmploymentType());
         employee.setStatus(dto.getStatus());
         employee.setHireDate(dto.getHireDate());
