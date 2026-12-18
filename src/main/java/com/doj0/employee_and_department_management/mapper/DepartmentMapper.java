@@ -15,9 +15,9 @@ public class DepartmentMapper {
     ) {
         Department department = new Department();
 
-        department.setName(dto.getName());
-        department.setDescription(dto.getDescription());
-        department.setLocation(dto.getLocation());
+        department.setName(dto.getName().trim());
+        department.setDescription(dto.getDescription().trim());
+        department.setLocation(dto.getLocation().trim());
 
         return department;
     }
