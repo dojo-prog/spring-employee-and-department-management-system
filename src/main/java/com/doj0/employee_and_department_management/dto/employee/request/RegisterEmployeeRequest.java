@@ -1,6 +1,7 @@
 package com.doj0.employee_and_department_management.dto.employee.request;
 
 import java.time.LocalDate;
+import java.util.UUID;
 
 import com.doj0.employee_and_department_management.domain.enums.main.EmployeeStatus;
 import com.doj0.employee_and_department_management.domain.enums.main.EmploymentType;
@@ -16,6 +17,9 @@ import lombok.Setter;
 @Getter
 @Setter
 public class RegisterEmployeeRequest {
+
+    @NotNull(message = "Department is required")
+    private UUID departmentId;
 
     @NotBlank(message = "First name cannot be blank")
     @Size(min = 2, max = 150, message = "First name must be between 2 and 150 characters")
